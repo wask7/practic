@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@android:color/white"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:background="@drawable/header_rounded">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/ic_contacts"
+                android:contentDescription="Контакты"/>
+
+            <TextView
+                android:text="Контакты НИИ ЦПС"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_border"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="Акционерное общество 'Научно-исследовательский институт Центрпрограммсистем'"
+                android:textColor="#2E7D32"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Почтовый адрес: Российская Федерация, 170024, г. Тверь, пр. Николая Корыткова, д. 3А"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Официальный сайт: www.cps.tver.ru\nЭлектронная почта: info@cps.tver.ru"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Приемная генерального директора:\nТелефон/Факс: +7 (4822) 399‑100"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="По вопросам развития и маркетинга:\nТелефон: +7 (4822) 39-91-82"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Мы в социальных сетях:\nСообщество НИИ 'Центрпрограммсистем' ВКонтакте"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Схема проезда:\nОбщественным транспортом: от ж/д и автовокзала — перейти дорогу и на автобусах № 2, 227 доехать до остановки 'НПО Центрпрограммсистем' (~25 мин.), перейти дорогу, вход за железным забором направо.\n\nНа машине: 1,5 км в сторону центра по проспекту Н. Корыткова с окружной дороги трассы Москва - Санкт-Петербург. Со стороны Москвы — поворот направо, со стороны Санкт-Петербурга — через мост р. Волга, после светофора развернуться, проехать под мостом, затем сразу направо в город (вдоль Полиграф-комбината Детской литературы)."
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
